@@ -1,4 +1,4 @@
-## **Nerede Ne Var Uygulaması Wiki Sayfasına Hoşgeldiniz!**
+## **Nöbetçi Eczaneler Uygulaması Wiki Sayfasına Hoşgeldiniz!**
 
 Burada uygulamayı nasıl kullanacağınıza dair içerikleri bulabileceksiniz.
 
